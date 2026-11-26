@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.shakelahmmed.multitrackstudio",
+        "sha256_cert_fingerprints": ["C4:BA:91:82:41:49:10:4F:5A:0B:32:F7:A4:6D:35:E4:44:9A:A9:A8:CD:6D:71:2C:31:51:A0:F7:99:82:14:BB"]
+      }
+    }]
